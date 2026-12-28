@@ -2,7 +2,7 @@
 
 <p align="center">Connecting Talent with Opportunities</p>
 
-<p align="center">**An initiative of Satha Taraka Organization (STO)**</p>
+**An initiative of Satha Taraka Organization (STO)**
 
 ---
 
@@ -158,9 +158,9 @@ The following are potential future improvements and are not currently implemente
 **Talent Nexus**  
 An initiative of Satha Taraka Organization (STO)
 
-- **Phone:** 9666051294
-- **Email:** talentnexus4@gmail.com
-- **Social Media:** @talentnexus4 · @satha_taraka
+- **📞Phone:** 9666051294
+- **📧Email:** talentnexus4@gmail.com
+- **🌐Social Media:** @talentnexus4 · @satha_taraka
 
 ## 📌 Project Status
 
