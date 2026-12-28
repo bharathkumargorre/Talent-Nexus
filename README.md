@@ -2,7 +2,7 @@
 
 <p align="center">Connecting Talent with Opportunities</p>
 
-<p align="center"**An initiative of Satha Taraka Organization (STO)**</p>
+<p align="center">**An initiative of Satha Taraka Organization (STO)**</p>
 
 ---
 
