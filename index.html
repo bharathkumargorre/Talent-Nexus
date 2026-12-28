@@ -1,0 +1,654 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Talent Nexus | Connecting Talent to Global Opportunity</title>
+
+  <meta name="description" content="Talent Nexus, an initiative of Satha Taraka Organization, empowers students through career guidance, skill development, training and placement opportunities.">
+  <meta name="keywords" content="Talent Nexus, Satha Taraka Organization, career guidance, skill development, placements">
+  <meta name="author" content="Satha Taraka Organization">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080607">
+
+  <meta property="og:title" content="Talent Nexus">
+  <meta property="og:description" content="Connecting talent to global opportunity.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Registration button */
+    .join-nav {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      visibility: visible !important;
+      opacity: 1 !important;
+      background: #e0202f !important;
+      color: #ffffff !important;
+      padding: 12px 24px !important;
+      border: 1px solid #ff4a55 !important;
+      border-radius: 30px !important;
+      text-decoration: none !important;
+      font-family: 'DM Sans', sans-serif !important;
+      font-size: 13px !important;
+      font-weight: 700 !important;
+      letter-spacing: 1px !important;
+      position: relative !important;
+      z-index: 999999 !important;
+      transition: .3s ease;
+    }
+
+    .join-nav:hover {
+      background: #ff4a55 !important;
+      transform: translateY(-3px);
+    }
+
+    .join-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 15px 30px;
+      margin-top: 25px;
+      background: #e0202f;
+      color: white !important;
+      border: 1px solid #ff4a55;
+      border-radius: 40px;
+      text-decoration: none !important;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      transition: .3s ease;
+    }
+
+    .join-btn:hover {
+      background: #ff4a55;
+      transform: translateY(-4px);
+    }
+
+    .join-btn span {
+      font-size: 20px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .join-note {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #c9b8b9;
+    }
+
+    @media(max-width: 760px) {
+      header nav a.join-nav,
+      nav a.join-nav {
+        display: inline-flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 3D Background -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div id="prog"></div>
+
+  <!-- Navigation -->
+  <header id="top">
+
+    <a class="brand" href="#hero" aria-label="Talent Nexus Home">
+      <span class="orb">
+        <img src="assets/logo.png" alt="Talent Nexus Logo" width="28" height="27">
+      </span>
+      TALENT NEXUS
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">ABOUT</a>
+      <a href="#offer">SERVICES</a>
+      <a href="#impact">IMPACT</a>
+      <a href="#partners">PARTNERS</a>
+      <a href="#contact">CONTACT</a>
+
+      <a
+        class="join-nav"
+        href="https://docs.google.com/forms/d/e/1FAIpQLSfd84ODWlZtcPmfF5ir8xNSPOh9_5ZWjDK5m9I02VFGicgCUw/viewform?usp=header"
+        target="_blank"
+        rel="noopener noreferrer"
+      >JOIN US →</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero">
+
+      <p class="tag reveal">
+        AN INITIATIVE OF SATHA TARAKA ORGANIZATION
+      </p>
+
+      <h1 class="big extrude reveal" style="--i:1">
+        TALENT NEXUS
+      </h1>
+
+      <p class="sub reveal" style="--i:2">
+        Connecting talent to global opportunity
+      </p>
+
+      <div class="hero-actions reveal" style="--i:3">
+        <a
+          class="join-btn"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSfd84ODWlZtcPmfF5ir8xNSPOh9_5ZWjDK5m9I02VFGicgCUw/viewform?usp=header"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Join Talent Nexus <span>→</span>
+        </a>
+      </div>
+
+      <p class="join-note reveal">
+        Take the next step towards your career.
+      </p>
+
+      <div class="cue">
+        SCROLL
+        <i></i>
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="dark">
+
+      <div class="wrap two-col">
+
+        <div>
+          <span class="eyebrow reveal">INTRODUCTION</span>
+
+          <h2 class="reveal" style="--i:1">
+            A bridge between classroom and career.
+          </h2>
+
+          <div class="bar reveal" style="--i:2"></div>
+        </div>
+
+        <div>
+          <p class="lead reveal" style="--i:1">
+            Talent Nexus is an initiative of Satha Taraka Organization.
+            It empowers students and young professionals through career
+            guidance, training and placement opportunities, so they have
+            the skills, knowledge and confidence to excel in their careers.
+          </p>
+
+          <p class="lead reveal" style="--i:2;margin-top:22px">
+            It also nurtures entrepreneurial skills and innovative
+            thinking, giving aspiring entrepreneurs a platform to
+            explore, refine and implement their ideas.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ORIGIN -->
+    <section class="red" style="min-height:100vh;display:flex;align-items:center">
+
+      <div class="wrap">
+        <span class="eyebrow reveal">ORIGIN OF THE CREATIVE IDEA</span>
+
+        <p class="scrub">
+          Give students the right guidance and industry exposure,
+          and you build career-ready people and a skilled workforce
+          for the future.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- VISION AND MISSION -->
+    <div class="stackwrap">
+
+      <section class="stack glow" style="z-index:1">
+        <div class="wrap">
+
+          <span class="eyebrow reveal">OUR VISION</span>
+
+          <h2 class="reveal" style="--i:1">
+            A trusted platform that empowers every learner.
+          </h2>
+
+          <div class="bar reveal" style="--i:2"></div>
+
+          <p class="lead reveal" style="--i:3">
+            Graduates, undergraduates and postgraduates get the right
+            career guidance, skill-based training and placement
+            opportunities, so they can reach professional excellence
+            and contribute meaningfully to society.
+          </p>
+
+        </div>
+      </section>
+
+      <section class="stack red" style="z-index:2">
+        <div class="wrap">
+
+          <span class="eyebrow reveal">OUR MISSION</span>
+
+          <h2 class="reveal" style="--i:1">
+            Bridging the gap between education and employment.
+          </h2>
+
+          <div class="bar reveal" style="--i:2"></div>
+
+          <p class="lead reveal" style="--i:3">
+            Personal career guidance, industry-relevant training
+            and reliable placement support, so every learner is
+            prepared, confident and capable of securing the right
+            opportunities for a successful future.
+          </p>
+
+        </div>
+      </section>
+
+    </div>
+
+    <!-- OBJECTIVES -->
+    <section class="dark" style="z-index:3">
+
+      <div class="wrap">
+
+        <span class="eyebrow reveal">OUR OBJECTIVES</span>
+
+        <h2 class="reveal" style="--i:1;margin-bottom:40px">
+          Three things we set out to do.
+        </h2>
+
+        <div class="row reveal left">
+          <b>01</b>
+          <p>Guide UG, PG and graduate students to suitable career paths.</p>
+        </div>
+
+        <div class="row reveal left" style="--i:1">
+          <b>02</b>
+          <p>Provide technical, soft skills, aptitude and interview training.</p>
+        </div>
+
+        <div class="row reveal left" style="--i:2">
+          <b>03</b>
+          <p>Connect learners with relevant placement opportunities in industry.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- WHO WE SERVE -->
+    <section id="offer" class="glow" style="z-index:3">
+
+      <div class="wrap">
+
+        <span class="eyebrow reveal">WHO WE SERVE</span>
+
+        <h2 class="reveal" style="--i:1;margin-bottom:44px">
+          Support for every stage of the journey.
+        </h2>
+
+        <div class="grid">
+
+          <div class="card tilt reveal" style="--i:0">
+            <span class="n">01</span>
+            <h3>ITI / Diploma</h3>
+            <p>Learners from ITI and diploma programs.</p>
+          </div>
+
+          <div class="card tilt reveal" style="--i:1">
+            <span class="n">02</span>
+            <h3>Undergraduates</h3>
+            <p>B.Tech / BE and degree students.</p>
+          </div>
+
+          <div class="card tilt reveal" style="--i:2">
+            <span class="n">03</span>
+            <h3>Graduates</h3>
+            <p>B.Tech / BE and degree graduates.</p>
+          </div>
+
+          <div class="card tilt reveal" style="--i:3">
+            <span class="n">04</span>
+            <h3>Postgraduates</h3>
+            <p>MBA, M.Com, M.Sc and more.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CORE SERVICES -->
+    <section class="dark" style="z-index:3">
+
+      <div class="wrap">
+
+        <span class="eyebrow reveal">OUR CORE SERVICES</span>
+
+        <h2 class="reveal" style="--i:1;margin-bottom:44px">
+          Four services, one path to a career.
+        </h2>
+
+        <div class="grid two">
+
+          <div class="card tilt reveal" style="--i:0">
+            <span class="n">A</span>
+            <h3>Career guidance</h3>
+            <p>Finding the right career path for every learner.</p>
+          </div>
+
+          <div class="card tilt reveal" style="--i:1">
+            <span class="n">B</span>
+            <h3>Training and skill development</h3>
+            <p>Technical skills, soft skills, aptitude and interview preparation.</p>
+          </div>
+
+          <div class="card tilt reveal" style="--i:2">
+            <span class="n">C</span>
+            <h3>Placement opportunities</h3>
+            <p>Connecting learners with relevant roles in industry.</p>
+          </div>
+
+          <div class="card tilt reveal" style="--i:3">
+            <span class="n">D</span>
+            <h3>Entrepreneurship development</h3>
+            <p>A platform to explore, refine and implement ideas.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- GOALS -->
+    <section id="impact" class="glow" style="z-index:3">
+
+      <div class="wrap">
+
+        <span class="eyebrow reveal">OUR GOALS</span>
+
+        <h2 class="reveal" style="--i:1;margin-bottom:44px">
+          Six goals that guide our work.
+        </h2>
+
+        <div class="grid">
+
+          <div class="goal tilt reveal" style="--i:0">
+            Build skills for the future
+          </div>
+
+          <div class="goal tilt reveal" style="--i:1">
+            Foster leadership and voice
+          </div>
+
+          <div class="goal tilt reveal" style="--i:2">
+            Promote economic independence
+          </div>
+
+          <div class="goal tilt reveal" style="--i:3">
+            Encourage social responsibility
+          </div>
+
+          <div class="goal tilt reveal" style="--i:4">
+            Sustain partnership and impact
+          </div>
+
+          <div class="goal tilt reveal" style="--i:5">
+            Placement support
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- EXPECTED OUTCOMES -->
+    <section class="dark" style="z-index:3">
+
+      <div class="wrap two-col">
+
+        <div>
+          <span class="eyebrow reveal">EXPECTED OUTCOMES</span>
+
+          <h2 class="reveal" style="--i:1">
+            What success looks like.
+          </h2>
+        </div>
+
+        <div>
+
+          <div class="chk reveal">
+            Improved employability for students
+          </div>
+
+          <div class="chk reveal" style="--i:1">
+            Stronger industry and academia linkage
+          </div>
+
+          <div class="chk reveal" style="--i:2">
+            A structured career path for all categories of learners
+          </div>
+
+          <div class="chk reveal" style="--i:3">
+            Increased placement success rate
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PARTNERS -->
+    <section id="partners" class="glow" style="z-index:3">
+
+      <div class="wrap">
+
+        <span class="eyebrow reveal">OUR TRUSTED PARTNERS</span>
+
+        <h2 class="reveal" style="--i:1;margin-bottom:44px">
+          Growing with partners who share our goal.
+        </h2>
+
+        <div class="logos">
+
+          <div class="reveal" style="--i:0">
+            <div class="tile tilt">
+              <img
+                src="assets/partner-tutormate.png"
+                alt="Tutormate logo"
+                loading="lazy"
+              >
+            </div>
+            <p class="cap">Tutormate</p>
+          </div>
+
+          <div class="reveal" style="--i:1">
+            <div class="tile tilt">
+              <img
+                src="assets/partner-rs.png"
+                alt="RS Groups logo"
+                loading="lazy"
+              >
+            </div>
+            <p class="cap">RS Groups</p>
+          </div>
+
+          <div class="reveal" style="--i:2">
+            <div class="tile open">Business partner</div>
+          </div>
+
+          <div class="reveal" style="--i:3">
+            <div class="tile open">Financial partner</div>
+          </div>
+
+          <div class="reveal" style="--i:4">
+            <div class="tile open">Educational partner</div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- 2037 TARGET -->
+    <section class="red" style="z-index:3;text-align:center;min-height:100vh;display:flex;align-items:center">
+
+      <div class="wrap">
+
+        <span class="eyebrow reveal">THE TARGET FOR 2037</span>
+
+        <div class="huge extrude reveal" style="--i:1">
+          <span class="count" data-to="5">5</span> LAKH
+        </div>
+
+        <p class="reveal" style="--i:2;font-family:var(--display);font-size:clamp(26px,4.4vw,60px);margin-top:12px">
+          sustainable employment opportunities by 2037
+        </p>
+
+        <p class="lead reveal" style="--i:3;margin:22px auto 0">
+          Contributing to inclusive economic growth and national development.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- EDUCATE AND EMPOWER -->
+    <section class="dark" style="z-index:3">
+
+      <div class="wrap two-col">
+
+        <div class="cubewrap reveal" aria-label="Rotating cube">
+          <div class="cube">
+            <i>EDUCATE</i>
+            <i>EMPOWER</i>
+            <i>INNOVATION</i>
+            <i>TALENT</i>
+            <i>NEXUS</i>
+            <i>OPPORTUNITY</i>
+          </div>
+        </div>
+
+        <div>
+
+          <h2 class="reveal" style="--i:1">
+            Connecting talent to opportunity…
+          </h2>
+
+          <div class="bar reveal" style="--i:2"></div>
+
+          <p class="lead reveal" style="--i:3">
+            Educate learners, empower them with skills and open the
+            door to innovation and careers.
+          </p>
+
+          <a
+            class="join-btn reveal"
+            style="--i:4"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfd84ODWlZtcPmfF5ir8xNSPOh9_5ZWjDK5m9I02VFGicgCUw/viewform?usp=header"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Start Your Journey <span>→</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="glow" style="z-index:3">
+
+      <div class="wrap two-col">
+
+        <div>
+
+          <span class="eyebrow reveal">REACH US</span>
+
+          <h2 class="reveal" style="--i:1">
+            Let’s build careers together.
+          </h2>
+
+          <a
+            class="join-btn reveal"
+            style="--i:2"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfd84ODWlZtcPmfF5ir8xNSPOh9_5ZWjDK5m9I02VFGicgCUw/viewform?usp=header"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Register Now <span>→</span>
+          </a>
+
+        </div>
+
+        <div class="reach">
+
+          <div class="item reveal">
+            <small>PHONE</small>
+            <p><a href="tel:9666051294">9666051294</a></p>
+          </div>
+
+          <div class="item reveal" style="--i:1">
+            <small>EMAIL</small>
+            <p><a href="mailto:talentnexus4@gmail.com">talentnexus4@gmail.com</a></p>
+          </div>
+
+          <div class="item reveal" style="--i:2">
+            <small>FOLLOW US</small>
+            <p>talentnexus4 · satha_taraka</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>TALENT NEXUS · Powered by STO</span>
+    <span>An initiative of Satha Taraka Organization © 2026</span>
+  </footer>
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
